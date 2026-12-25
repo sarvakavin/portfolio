@@ -28,6 +28,7 @@ Everything on the page comes from **`src/content/site.ts`**: name, intro, timeli
 
 - **Portrait**: replace `public/images/portrait.webp` (keep about a 27:40 ratio) or point `portrait.src` at another file. Set `portrait: null` to show a monogram instead.
 - **GitHub**: set `contact.github` to the profile URL and a GitHub link appears in Contact and in the SEO data.
+- **Project code links**: set `repo` on a project and its case study shows a “View the code on GitHub” button.
 - **Hobbies**: add items to `beyond.hobbies` and an "Off the clock" column appears in Beyond work.
 - **Site URL**: set `NEXT_PUBLIC_SITE_URL` (used for canonical, Open Graph, sitemap and robots).
 

@@ -112,6 +112,22 @@ export function CaseStudyView({ project, onBack }: { project: CaseStudy; onBack:
           {project.pitch}
         </motion.p>
 
+        {project.repo ? (
+          <motion.a
+            href={project.repo}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group mt-8 inline-flex min-h-12 items-center gap-3 rounded-full border border-line px-6 text-[15px] font-medium transition-colors duration-500 hover:border-ink"
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.55, duration: 0.9, ease: EASE }}
+          >
+            View the code on GitHub
+            <Arrow className="-rotate-45 transition-transform duration-500 group-hover:rotate-0" />
+            <span className="sr-only">(opens in a new tab)</span>
+          </motion.a>
+        ) : null}
+
         <motion.dl
           className="mt-12 grid grid-cols-2 border-t border-line text-[15px] md:grid-cols-4"
           initial={{ opacity: 0 }}

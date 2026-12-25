@@ -32,6 +32,8 @@ export type CaseStudy = {
   role: string;
   status: string;
   stack: string[];
+  /** Public source code for the project. Shown as a link in the case study. */
+  repo?: string;
   pitch: string;
   cover?: { src: string; alt: string; width: number; height: number };
   gallery?: { src: string; alt: string; caption: string; width: number; height: number }[];
@@ -175,6 +177,7 @@ export const site = {
       role: "End to end: design, build, test",
       status: "18 / 18 tests passing",
       stack: ["YOLOv4", "GoCV", "OpenCV", "Golang", "Goroutines", "REST", "MySQL 8", "Postman"],
+      repo: "https://github.com/sarvakavin/ANIMAL-INTRUSION-DETECTION-SYSTEM",
       pitch:
         "Spots elephants, tigers, leopards, wild boars and deer in a camera feed, and turns each sighting into a logged alert in under 400 ms.",
       cover: {
@@ -341,6 +344,7 @@ func main() {
       role: "Data analysis, modelling, deployment",
       status: "Deployed on Streamlit",
       stack: ["Python", "NLTK", "scikit-learn", "pandas", "Streamlit"],
+      repo: "https://github.com/sarvakavin/sms-spam",
       pitch:
         "Reads a text message and decides, in real time, whether it is spam. Built by comparing 7 classifiers on more than 5,500 real messages.",
       overview: {
@@ -443,7 +447,7 @@ func main() {
       { label: "Phone", href: "tel:+917810024150", display: "+91 78100 24150" },
     ] as Link[],
     /** e.g. "https://github.com/username". Hidden while empty. */
-    github: "",
+    github: "https://github.com/sarvakavin",
   },
 };
 
