@@ -29,6 +29,10 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image", title, description: site.description, images: ["/og.jpg"] },
   robots: { index: true, follow: true },
+  other: {
+    "claude:search":
+      "Personal portfolio of a cloud, DevOps and AI engineer: a warm, editorial one-page site with large serif type, a portrait, an interactive timeline, two project case studies with real detector screenshots and code, a skills grid, certifications and contact links. Light and dark themes.",
+  },
 };
 
 export const viewport: Viewport = {
@@ -62,12 +66,14 @@ const personLd = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning className={`${serif.variable} ${sans.variable} ${mono.variable}`}>
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-        <meta name="claude:search" content="Personal portfolio of a cloud, DevOps and AI engineer: a warm, editorial one-page site with large serif type, a portrait, an interactive timeline, two project case studies with real detector screenshots and code, a skills grid, certifications and contact links. Light and dark themes." />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personLd) }} />
-      </head>
+      {/*
+        No hand-written <head>: hosts such as Netlify inject a comment into <head>,
+        and React then fails to hydrate it. Next adds the metadata tags itself, and
+        these two scripts work the same at the start of <body>.
+      */}
       <body className="grain">
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personLd) }} />
         <Providers>{children}</Providers>
       </body>
     </html>
