@@ -56,7 +56,7 @@ export const site = {
   /** Set NEXT_PUBLIC_SITE_URL for a custom domain; on Netlify the site address is picked up automatically. */
   url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
   description:
-    "Sarvesswaran S is a Cloud, DevOps and AI engineer in Chennai. M.Sc. Computer Science (SRM IST, 2026), AWS Academy Cloud Virtual Intern (Grade A), and builder of a real-time YOLOv4 animal intrusion detection system in Golang.",
+    "Sarvesswaran S is a Cloud, DevOps and AI engineer in Chennai. M.Sc. Information Technology (SRM IST, 2026), AWS Academy Cloud Virtual Intern (Grade A), and builder of a real-time YOLOv4 animal intrusion detection system in Golang.",
 
   /** Put a photo at /public/images/portrait.jpg and set src to "/images/portrait.jpg". */
   portrait: {
@@ -79,7 +79,7 @@ export const site = {
 
   about: {
     lead:
-      "I studied computer science in Coimbatore and Chennai, and I learn best by building things that have to work outside a notebook.",
+      "I studied computer science in Coimbatore and information technology in Chennai, and I learn best by building things that have to work outside a notebook.",
     story: [
       "My B.Sc. at Sri Krishna Adithya College gave me the fundamentals. My M.Sc. at SRM Institute of Science and Technology is where I started putting the pieces together: a model, a service, a database and the cloud underneath them.",
       "Along the way I trained on AWS through the AWS Academy Cloud Virtual Internship, finished HCL GUVI's 110-hour employability program, and made AI tools part of how I write, test and document code.",
@@ -88,7 +88,7 @@ export const site = {
       { label: "Based in", value: "Chennai, India" },
       { label: "Focus", value: "Cloud, DevOps and applied AI" },
       { label: "Languages", value: "Golang, Python, Java, SQL" },
-      { label: "Education", value: "M.Sc. Computer Science, 2026" },
+      { label: "Education", value: "M.Sc. Information Technology, 2026" },
     ],
     interests: [
       "Real-time computer vision",
@@ -141,11 +141,11 @@ export const site = {
     {
       id: "msc",
       period: "2024 – 2026",
-      title: "M.Sc. Computer Science",
+      title: "M.Sc. Information Technology",
       org: "SRM Institute of Science and Technology, Chennai",
       kind: "Education",
       highlight: "CGPA 8.5",
-      summary: "Postgraduate study in computer science, ending with the animal intrusion detection project.",
+      summary: "Postgraduate study in information technology, ending with the animal intrusion detection project.",
     },
     {
       id: "sms",
@@ -413,7 +413,7 @@ func main() {
   achievements: {
     highlights: [
       { value: "A", label: "Grade in the AWS Academy Cloud Virtual Internship" },
-      { value: "8.5", label: "CGPA, M.Sc. Computer Science" },
+      { value: "8.5", label: "CGPA, M.Sc. Information Technology" },
       { value: "18/18", label: "Tests passed on the detection system" },
       { value: "100%", label: "Precision of the spam classifier" },
     ] as Metric[],
